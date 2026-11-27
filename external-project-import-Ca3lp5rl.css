@@ -1,0 +1,1 @@
+@property --import-stack-reach{syntax:"<number>";inherits:true;initial-value:0}@keyframes import-stack-float{0%{transform:translateY(calc(var(--import-stack-reach) * var(--import-stack-unit)))}}
