@@ -1,0 +1,120 @@
+{
+  "pages": [
+    {
+      "canonicalPath": "/dashboard",
+      "url": "https://lovable.dev/dashboard",
+      "title": "Login",
+      "depth": 0,
+      "status": 200,
+      "templateSignature": "script>style>div.isolate>script>script>script>section",
+      "isPagination": false,
+      "internalLinks": [
+        "https://lovable.dev/signup?redirect=%2Fdashboard",
+        "https://lovable.dev/pricing?feature=BIZ_SSO"
+      ],
+      "paginationLinks": []
+    },
+    {
+      "canonicalPath": "/signup?redirect=%2Fdashboard",
+      "url": "https://lovable.dev/signup?redirect=%2Fdashboard",
+      "title": "Create account",
+      "depth": 1,
+      "status": 200,
+      "templateSignature": "script>style>div.isolate>script>script>script>section",
+      "isPagination": false,
+      "internalLinks": [
+        "https://lovable.dev/login?redirect=%2Fdashboard",
+        "https://lovable.dev/terms",
+        "https://lovable.dev/privacy",
+        "https://lovable.dev/pricing?feature=BIZ_SSO"
+      ],
+      "paginationLinks": []
+    },
+    {
+      "canonicalPath": "/pricing?feature=BIZ_SSO",
+      "url": "https://lovable.dev/pricing?feature=BIZ_SSO",
+      "title": "Lovable Pricing",
+      "depth": 1,
+      "status": 200,
+      "templateSignature": "a.rounded-1.5>section.pulse8mw8q1>script>style>div.isolate>script>script>script>div.pointer-events-none>section",
+      "isPagination": false,
+      "internalLinks": [
+        "https://lovable.dev/privacy",
+        "https://lovable.dev/home",
+        "https://lovable.dev/community",
+        "https://lovable.dev/enterprise-landing",
+        "https://lovable.dev/pricing",
+        "https://lovable.dev/security",
+        "https://lovable.dev/login?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+        "https://lovable.dev/signup?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+        "https://lovable.dev/signup",
+        "https://lovable.dev/enterprise-form",
+        "https://lovable.dev/students",
+        "https://lovable.dev/classroom",
+        "https://lovable.dev/download",
+        "https://lovable.dev/build/app-builder",
+        "https://lovable.dev/build/website-builder",
+        "https://lovable.dev/use-cases/ai-apps",
+        "https://lovable.dev/prototypes",
+        "https://lovable.dev/tools",
+        "https://lovable.dev/for-work",
+        "https://lovable.dev/small-business",
+        "https://lovable.dev/founders",
+        "https://lovable.dev/product-managers",
+        "https://lovable.dev/designers",
+        "https://lovable.dev/marketers",
+        "https://lovable.dev/sales",
+        "https://lovable.dev/ops",
+        "https://lovable.dev/people",
+        "https://lovable.dev/templates",
+        "https://lovable.dev/guides",
+        "https://lovable.dev/connect",
+        "https://lovable.dev/mcp",
+        "https://lovable.dev/videos",
+        "https://lovable.dev/blog",
+        "https://lovable.dev/support",
+        "https://lovable.dev/reviews",
+        "https://lovable.dev/sitemap",
+        "https://lovable.dev/partners",
+        "https://lovable.dev/partners/affiliates",
+        "https://lovable.dev/community-code-of-conduct",
+        "https://lovable.dev/vision",
+        "https://lovable.dev/careers",
+        "https://lovable.dev/brand",
+        "https://lovable.dev/terms",
+        "https://lovable.dev/cookie-policy",
+        "https://lovable.dev/do-not-sell-or-share-my-personal-information"
+      ],
+      "paginationLinks": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "/dashboard",
+      "to": "/signup?redirect=%2Fdashboard",
+      "label": "/signup?redirect=%2Fdashboard"
+    },
+    {
+      "from": "/dashboard",
+      "to": "/pricing?feature=BIZ_SSO",
+      "label": "/pricing?feature=BIZ_SSO"
+    }
+  ],
+  "templates": [
+    {
+      "signature": "script>style>div.isolate>script>script>script>section",
+      "pattern": "Shared Template #1 (2 pages)",
+      "paths": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "signature": "a.rounded-1.5>section.pulse8mw8q1>script>style>div.isolate>script>script>script>div.pointer-events-none>section",
+      "pattern": "Unique Layout (/pricing?feature=BIZ_SSO)",
+      "paths": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    }
+  ]
+}

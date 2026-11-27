@@ -1,0 +1,609 @@
+{
+  "projectId": "proj_1795776708636_399cef",
+  "generatedAt": "2026-11-27T10:52:13.646Z",
+  "totalDiscovered": 39,
+  "downloadedCount": 39,
+  "failedCount": 0,
+  "skippedCount": 0,
+  "totalBytes": 2662098,
+  "byCategory": {
+    "images": 2,
+    "logos": 3,
+    "icons": 16,
+    "fonts": 8,
+    "backgrounds": 0,
+    "videos": 0,
+    "css": 10,
+    "other": 0
+  },
+  "items": [
+    {
+      "id": "asset_efb00df2",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "filename": "roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 35912,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_8233a80d",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "filename": "roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 18592,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_f11a3eec",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "filename": "roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 14044,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_1f43499b",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "filename": "roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 10308,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_d84706f5",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "filename": "roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 22916,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_e225f715",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "filename": "roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "localRelativePath": "assets/fonts/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 32796,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_ce85cd16",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "filename": "CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "localRelativePath": "assets/fonts/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 133760,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_42786ad7",
+      "category": "fonts",
+      "originalUrl": "https://lovable.dev/assets/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2",
+      "filename": "CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2",
+      "localRelativePath": "assets/fonts/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/fonts/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2",
+      "mimeType": "font/woff2",
+      "sizeBytes": 32256,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_3c296b61",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-0c6b4e26e6",
+      "filename": "icon_9.svg",
+      "localRelativePath": "assets/icons/icon_9.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_9.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 8722,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_7c109ece",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-3cd2d4c1b7",
+      "filename": "icon_10.svg",
+      "localRelativePath": "assets/icons/icon_10.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_10.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 455,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_74e5ba36",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-2283f0f90b",
+      "filename": "icon_11.svg",
+      "localRelativePath": "assets/icons/icon_11.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_11.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1049,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_8fe2877f",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-22a6d6fd13",
+      "filename": "icon_12.svg",
+      "localRelativePath": "assets/icons/icon_12.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_12.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 766,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_01001eed",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-38aedab0c6",
+      "filename": "icon_13.svg",
+      "localRelativePath": "assets/icons/icon_13.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_13.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 924,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_a5650f99",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-c17944f652",
+      "filename": "icon_14.svg",
+      "localRelativePath": "assets/icons/icon_14.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_14.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 10897,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_6dbc0282",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-c45b84e33c",
+      "filename": "icon_15.svg",
+      "localRelativePath": "assets/icons/icon_15.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_15.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 10899,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_4f9ec2b4",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-cb2ed0022d",
+      "filename": "icon_16.svg",
+      "localRelativePath": "assets/icons/icon_16.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_16.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 732,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_27c90a02",
+      "category": "images",
+      "originalUrl": "https://lovable.dev/cdn-cgi/image/width=1000,f=auto,fit=scale-down/https://assets.lovable.dev/img/marketing-content/_shared/faq/view-credits-on-message.png",
+      "filename": "view-credits-on-message.png",
+      "localRelativePath": "assets/images/view-credits-on-message.png",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/images/view-credits-on-message.png",
+      "mimeType": "image/png",
+      "sizeBytes": 19781,
+      "width": 0,
+      "height": 0,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_d2716df0",
+      "category": "images",
+      "originalUrl": "https://assets.lovable.dev/content/marketing/social/lovable-social-preview-fe2fea6c.jpg",
+      "filename": "lovable-social-preview-fe2fea6c.jpg",
+      "localRelativePath": "assets/images/lovable-social-preview-fe2fea6c.jpg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/images/lovable-social-preview-fe2fea6c.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 59222,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_4c1cb3ef",
+      "category": "logos",
+      "originalUrl": "inline-svg://logo-bd0bfbc7a7",
+      "filename": "brand_logo_19.svg",
+      "localRelativePath": "assets/logos/brand_logo_19.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/logos/brand_logo_19.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 12000,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_9f0ff9fc",
+      "category": "logos",
+      "originalUrl": "inline-svg://logo-c20b3fe436",
+      "filename": "brand_logo_20.svg",
+      "localRelativePath": "assets/logos/brand_logo_20.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/logos/brand_logo_20.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 573,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_77d55e31",
+      "category": "logos",
+      "originalUrl": "inline-svg://logo-d0417c2984",
+      "filename": "brand_logo_21.svg",
+      "localRelativePath": "assets/logos/brand_logo_21.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/logos/brand_logo_21.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 278,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_14840f77",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-71ed753d0c",
+      "filename": "icon_22.svg",
+      "localRelativePath": "assets/icons/icon_22.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_22.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 8756,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_d7c455bf",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-77e5d3646a",
+      "filename": "icon_23.svg",
+      "localRelativePath": "assets/icons/icon_23.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_23.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 762,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_045833bf",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-37db692503",
+      "filename": "icon_24.svg",
+      "localRelativePath": "assets/icons/icon_24.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_24.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1768,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_bb9a10d5",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-e888874ee9",
+      "filename": "icon_25.svg",
+      "localRelativePath": "assets/icons/icon_25.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_25.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 627,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_63be172f",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-9b0307a024",
+      "filename": "icon_26.svg",
+      "localRelativePath": "assets/icons/icon_26.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_26.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 635,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_530e30a9",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-d0af5d7c7e",
+      "filename": "icon_27.svg",
+      "localRelativePath": "assets/icons/icon_27.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_27.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 920,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_1d80dcb0",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-5f3430a490",
+      "filename": "icon_28.svg",
+      "localRelativePath": "assets/icons/icon_28.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_28.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 743,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_989945e5",
+      "category": "icons",
+      "originalUrl": "inline-svg://icon-2dea2a24dc",
+      "filename": "icon_29.svg",
+      "localRelativePath": "assets/icons/icon_29.svg",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/icons/icon_29.svg",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 2065,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_3d587a1c",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/globals-CNcnNSL_.css",
+      "filename": "globals-CNcnNSL_.css",
+      "localRelativePath": "assets/css/globals-CNcnNSL_.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/globals-CNcnNSL_.css",
+      "mimeType": "text/css",
+      "sizeBytes": 2198690,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_41f8e494",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/fonts-DJ9QoKXx.css",
+      "filename": "fonts-DJ9QoKXx.css",
+      "localRelativePath": "assets/css/fonts-DJ9QoKXx.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/fonts-DJ9QoKXx.css",
+      "mimeType": "text/css",
+      "sizeBytes": 2181,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_36ca07a9",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/app-shared-DFe-Lbx5.css",
+      "filename": "app-shared-DFe-Lbx5.css",
+      "localRelativePath": "assets/css/app-shared-DFe-Lbx5.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/app-shared-DFe-Lbx5.css",
+      "mimeType": "text/css",
+      "sizeBytes": 2419,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_f1fde5bc",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/app-boot-LZ075GGe.css",
+      "filename": "app-boot-LZ075GGe.css",
+      "localRelativePath": "assets/css/app-boot-LZ075GGe.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/app-boot-LZ075GGe.css",
+      "mimeType": "text/css",
+      "sizeBytes": 141,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_9662dfc1",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/ui-password-input-q5gntesh.css",
+      "filename": "ui-password-input-q5gntesh.css",
+      "localRelativePath": "assets/css/ui-password-input-q5gntesh.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/ui-password-input-q5gntesh.css",
+      "mimeType": "text/css",
+      "sizeBytes": 1663,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_73d76c71",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/dashboard-shared-XrNNOw-q.css",
+      "filename": "dashboard-shared-XrNNOw-q.css",
+      "localRelativePath": "assets/css/dashboard-shared-XrNNOw-q.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/dashboard-shared-XrNNOw-q.css",
+      "mimeType": "text/css",
+      "sizeBytes": 5595,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_fcc485f4",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/dashboard-boot-shared-CCAsT8dg.css",
+      "filename": "dashboard-boot-shared-CCAsT8dg.css",
+      "localRelativePath": "assets/css/dashboard-boot-shared-CCAsT8dg.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/dashboard-boot-shared-CCAsT8dg.css",
+      "mimeType": "text/css",
+      "sizeBytes": 1308,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_05b1a42d",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/app-lazy-shared-D16E2njm.css",
+      "filename": "app-lazy-shared-D16E2njm.css",
+      "localRelativePath": "assets/css/app-lazy-shared-D16E2njm.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/app-lazy-shared-D16E2njm.css",
+      "mimeType": "text/css",
+      "sizeBytes": 6052,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/dashboard",
+        "/signup?redirect=%2Fdashboard",
+        "/pricing?feature=BIZ_SSO"
+      ]
+    },
+    {
+      "id": "asset_e4164c4f",
+      "category": "css",
+      "originalUrl": "https://accounts.google.com/gsi/style",
+      "filename": "style.css",
+      "localRelativePath": "assets/css/style.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/style.css",
+      "mimeType": "text/css",
+      "sizeBytes": 696,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/signup?redirect=%2Fdashboard"
+      ]
+    },
+    {
+      "id": "asset_d92461c4",
+      "category": "css",
+      "originalUrl": "https://lovable.dev/assets/external-project-import-Ca3lp5rl.css",
+      "filename": "external-project-import-Ca3lp5rl.css",
+      "localRelativePath": "assets/css/external-project-import-Ca3lp5rl.css",
+      "publicServeUrl": "/project-files/proj_1795776708636_399cef/assets/css/external-project-import-Ca3lp5rl.css",
+      "mimeType": "text/css",
+      "sizeBytes": 195,
+      "status": "downloaded",
+      "referencedOnPages": [
+        "/pricing?feature=BIZ_SSO"
+      ]
+    }
+  ]
+}

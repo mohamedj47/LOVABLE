@@ -1,0 +1,94 @@
+{
+  "designSystem": {
+    "brandName": "Lovable",
+    "primaryFont": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+    "bodyFont": "system-ui, sans-serif",
+    "monoFont": "monospace",
+    "palette": {
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "textPrimary": "#0F172A",
+      "textMuted": "#64748B",
+      "accent": "#2563EB",
+      "accentContrast": "#FFFFFF",
+      "border": "#E2E8F0"
+    },
+    "typographyScale": [
+      {
+        "name": "h1-marketing",
+        "size": "52px",
+        "weight": "600"
+      },
+      {
+        "name": "h1-auth",
+        "size": "30px",
+        "weight": "480"
+      },
+      {
+        "name": "h3",
+        "size": "24px",
+        "weight": "600"
+      },
+      {
+        "name": "h2",
+        "size": "20px",
+        "weight": "480"
+      },
+      {
+        "name": "body",
+        "size": "16px",
+        "weight": "400"
+      },
+      {
+        "name": "button-auth",
+        "size": "16px",
+        "weight": "480"
+      },
+      {
+        "name": "button-ui",
+        "size": "14px",
+        "weight": "400"
+      }
+    ],
+    "spacingScale": [],
+    "radii": [],
+    "breakpoints": [],
+    "cssVariables": ":root {\n  --clone-bg: #FFFFFF;\n  --clone-surface: #F8FAFC;\n  --clone-text: #0F172A;\n  --clone-text-muted: #64748B;\n  --clone-accent: #2563EB;\n  --clone-accent-contrast: #FFFFFF;\n  --clone-border: #E2E8F0;\n  --clone-font-display: \"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif;\n  --clone-font-body: system-ui, sans-serif;\n  --clone-font-mono: monospace;\n}"
+  },
+  "pageSpecs": [
+    {
+      "pageId": "page_0",
+      "path": "/dashboard",
+      "title": "Login",
+      "templateGroup": "Shared Template #1 (2 pages)",
+      "purpose": "Reconstruct /dashboard preserving layout and content.",
+      "sections": [],
+      "navigationBehavior": "Standard internal link routing across cloned pages.",
+      "responsiveNotes": [],
+      "interactiveBehaviors": []
+    },
+    {
+      "pageId": "page_1",
+      "path": "/signup?redirect=%2Fdashboard",
+      "title": "Create account",
+      "templateGroup": "Shared Template #1 (2 pages)",
+      "purpose": "Reconstruct /signup?redirect=%2Fdashboard preserving layout and content.",
+      "sections": [],
+      "navigationBehavior": "Standard internal link routing across cloned pages.",
+      "responsiveNotes": [],
+      "interactiveBehaviors": []
+    },
+    {
+      "pageId": "page_2",
+      "path": "/pricing?feature=BIZ_SSO",
+      "title": "Lovable Pricing",
+      "templateGroup": "Unique Layout (/pricing?feature=BIZ_SSO)",
+      "purpose": "Reconstruct /pricing?feature=BIZ_SSO preserving layout and content.",
+      "sections": [],
+      "navigationBehavior": "Standard internal link routing across cloned pages.",
+      "responsiveNotes": [],
+      "interactiveBehaviors": []
+    }
+  ],
+  "reconstructedDesignTokensCss": ":root { --clone-bg: #FFFFFF; --clone-surface: #F8FAFC; --clone-surface-elevated: #FFFFFF; --clone-text: #0F172A; --clone-text-muted: #64748B; --clone-accent: #2563EB; --clone-accent-hover: #1D4ED8; --clone-accent-contrast: #FFFFFF; --clone-border: #E2E8F0; --clone-border-subtle: #F1F5F9; --clone-gradient-brand: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%); --clone-gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%); --clone-font-display: \"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif; --clone-font-body: system-ui, -apple-system, sans-serif; --clone-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; --clone-text-h1-marketing: 52px; --clone-weight-h1-marketing: 600; --clone-text-h1-auth: 30px; --clone-weight-h1-auth: 480; --clone-text-h3: 24px; --clone-weight-h3: 600; --clone-text-h2: 20px; --clone-weight-h2: 480; --clone-text-body: 16px; --clone-weight-body: 400; --clone-text-btn-auth: 16px; --clone-weight-btn-auth: 480; --clone-text-btn-ui: 14px; --clone-weight-btn-ui: 400; --clone-space-1: 4px; --clone-space-2: 8px; --clone-space-3: 12px; --clone-space-4: 16px; --clone-space-6: 24px; --clone-space-8: 32px; --clone-space-12: 48px; --clone-space-16: 64px; --clone-radius-sm: 6px; --clone-radius-md: 10px; --clone-radius-lg: 16px; --clone-radius-full: 9999px; --clone-shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05); --clone-shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08); --clone-shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.12); --clone-bp-sm: 640px; --clone-bp-md: 768px; --clone-bp-lg: 1024px; --clone-bp-xl: 1280px; }"
+}

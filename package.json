@@ -1,0 +1,21 @@
+{
+  "name": "cloned-lovable-dev",
+  "version": "1.0.0",
+  "description": "LOVABLE.DEV - Reconstructed Web Package - Cloned full-stack web application with Express backend, Mongoose database models, and Form Action Hijacker.",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "serve:static": "npx serve . -p 3000",
+    "build": "echo 'Full-stack web package ready'"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded', () => { console.log('Cloned site loaded: lovable.dev'); if (window.lucide) window.lucide.createIcons(); });

@@ -1,0 +1,1 @@
+.is-active { display: block !important; } .hidden { display: none !important; } [aria-expanded='false'] + .dropdown-content { display: none; } [aria-expanded='true'] + .dropdown-content { display: block; } .mobile-nav-open { display: block !important; }

@@ -1,0 +1,68 @@
+[
+  {
+    "pageId": "page_0",
+    "path": "/dashboard",
+    "overallSimilarityScore": 97.61,
+    "comparedAt": "2026-11-27T10:55:41.254Z",
+    "viewports": {
+      "desktop": {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 900,
+        "visualSimilarityScore": 95.27,
+        "mismatchedPixels": 61271,
+        "totalPixels": 1296000,
+        "originalScreenshotUrl": "/screenshots/page_0_desktop.png",
+        "reconstructedScreenshotUrl": "/screenshots/recon_page_0_desktop.png",
+        "diffImageUrl": "/screenshots/diff_page_0_desktop.png",
+        "layoutDifferences": [],
+        "missingImages": [],
+        "fontDifferences": [],
+        "colorDifferences": [],
+        "spacingDifferences": [],
+        "missingSections": [],
+        "brokenLinks": [],
+        "nonfunctionalInteractions": []
+      },
+      "tablet": {
+        "viewport": "tablet",
+        "width": 768,
+        "height": 1024,
+        "visualSimilarityScore": 99.55,
+        "mismatchedPixels": 3515,
+        "totalPixels": 786432,
+        "originalScreenshotUrl": "/screenshots/page_0_tablet.png",
+        "reconstructedScreenshotUrl": "/screenshots/recon_page_0_tablet.png",
+        "diffImageUrl": "/screenshots/diff_page_0_tablet.png",
+        "layoutDifferences": [],
+        "missingImages": [],
+        "fontDifferences": [],
+        "colorDifferences": [],
+        "spacingDifferences": [],
+        "missingSections": [],
+        "brokenLinks": [],
+        "nonfunctionalInteractions": []
+      },
+      "mobile": {
+        "viewport": "mobile",
+        "width": 390,
+        "height": 844,
+        "visualSimilarityScore": 98.01,
+        "mismatchedPixels": 6551,
+        "totalPixels": 329160,
+        "originalScreenshotUrl": "/screenshots/page_0_mobile.png",
+        "reconstructedScreenshotUrl": "/screenshots/recon_page_0_mobile.png",
+        "diffImageUrl": "/screenshots/diff_page_0_mobile.png",
+        "layoutDifferences": [],
+        "missingImages": [],
+        "fontDifferences": [],
+        "colorDifferences": [],
+        "spacingDifferences": [],
+        "missingSections": [],
+        "brokenLinks": [],
+        "nonfunctionalInteractions": []
+      }
+    },
+    "correctionSummary": []
+  }
+]

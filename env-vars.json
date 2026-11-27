@@ -1,0 +1,38 @@
+[
+  {
+    "key": "SESSION_SECRET",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "Server Function RPC Hydration and Email Authentication"
+  },
+  {
+    "key": "DATABASE_URL",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "Email Authentication and Account Registration"
+  },
+  {
+    "key": "FIREBASE_API_KEY",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "OAuth Social Sign-In and Google Identity Services"
+  },
+  {
+    "key": "FIREBASE_AUTH_DOMAIN",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "OAuth Social Sign-In and Google Identity Services"
+  },
+  {
+    "key": "GOOGLE_CLIENT_ID",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "OAuth Social Sign-In and Google Identity Services"
+  },
+  {
+    "key": "SENTRY_DSN",
+    "exampleValue": "",
+    "category": "external_api",
+    "requiredForFeature": "Client Telemetry and Error Envelope Reporting"
+  }
+]

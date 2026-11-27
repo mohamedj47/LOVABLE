@@ -1,0 +1,23 @@
+{
+  "id": "proj_1795776708636_399cef",
+  "targetUrl": "https://lovable.dev/dashboard",
+  "domain": "lovable.dev",
+  "title": "Login",
+  "status": "compared",
+  "createdAt": "2026-11-27T10:51:48.639Z",
+  "updatedAt": "2026-11-27T10:55:41.300Z",
+  "exportedAt": "2026-11-27T10:57:31.223Z",
+  "counts": {
+    "crawledPages": 3,
+    "reconstructedPages": 3,
+    "exportedHtmlPages": 3,
+    "reusableComponents": 6,
+    "assetsDownloaded": 39,
+    "inlineSvgs": 46,
+    "screenshots": 15,
+    "interceptedRequests": 14,
+    "classifiedFeatures": 10,
+    "visualComparisons": 1,
+    "mockRoutes": 6
+  }
+}

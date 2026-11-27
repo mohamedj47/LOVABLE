@@ -1,0 +1,2150 @@
+[
+  {
+    "url": "https://lovable.dev/dashboard",
+    "canonicalPath": "/dashboard",
+    "depth": 0,
+    "title": "Login",
+    "status": 200,
+    "statusText": "OK",
+    "latencyMs": 6667,
+    "templateSignature": "script>style>div.isolate>script>script>script>section",
+    "isPagination": false,
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover",
+      "theme-color": "#fcfbf8",
+      "csp-nonce": "W0aFfvDBIu8PHkv9vn5Bqg==",
+      "robots": "noindex",
+      "referrer": "no-referrer",
+      "description": "Log in to Lovable"
+    },
+    "domTree": {
+      "tag": "body",
+      "classes": [
+        "flex",
+        "min-h-dvh",
+        "flex-col"
+      ],
+      "childrenCount": 2,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "children": [
+        {
+          "tag": "div",
+          "classes": [
+            "isolate",
+            "flex",
+            "min-h-0",
+            "flex-1",
+            "flex-col"
+          ],
+          "childrenCount": 4,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900
+          },
+          "children": [
+            {
+              "tag": "output",
+              "classes": [
+                "pulse10l6tqk",
+                "pulse1i1rx1s",
+                "pulsejm9jq1",
+                "pulse1717udv",
+                "pulseb3r6kr"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": -1,
+                "y": -1,
+                "width": 1,
+                "height": 1
+              },
+              "children": []
+            },
+            {
+              "tag": "span",
+              "classes": [],
+              "childrenCount": 0,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "fixed",
+                "right-4",
+                "z-50",
+                "flex",
+                "flex-col-reverse"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": 1424,
+                "y": 884,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "contents"
+              ],
+              "childrenCount": 1,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "flex",
+                    "min-h-dvh",
+                    "flex-col"
+                  ],
+                  "childrenCount": 1,
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "grid",
+                        "flex-1",
+                        "lg:grid-cols-2"
+                      ],
+                      "childrenCount": 2,
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 1440,
+                        "height": 900
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "classes": [],
+          "childrenCount": 0,
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1440,
+            "height": 0
+          },
+          "children": []
+        }
+      ]
+    },
+    "headings": [
+      {
+        "level": 1,
+        "text": "Log in"
+      }
+    ],
+    "navLinks": [],
+    "internalLinks": [
+      "https://lovable.dev/signup?redirect=%2Fdashboard",
+      "https://lovable.dev/pricing?feature=BIZ_SSO"
+    ],
+    "paginationLinks": [],
+    "typography": [
+      {
+        "role": "h1",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "480",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Log in"
+      },
+      {
+        "role": "body",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "(function J(e,t,s,o,l){try{const d=document.documentElement,"
+      },
+      {
+        "role": "button",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "480",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Continue with Google"
+      }
+    ],
+    "colors": [],
+    "gradients": [],
+    "spacings": {
+      "containerMaxWidths": [
+        "350px"
+      ],
+      "sectionPaddings": [],
+      "gaps": [
+        "12px",
+        "32px",
+        "16px",
+        "8px",
+        "6px"
+      ],
+      "borderRadii": [
+        "3.35544e+07px",
+        "12px",
+        "16px"
+      ],
+      "boxShadows": [
+        "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0"
+      ]
+    },
+    "breakpoints": [
+      "(-webkit-device-pixel-ratio >= 2), (resolution >= 2x)",
+      "(forced-colors: active)",
+      "(prefers-reduced-motion: reduce)",
+      "(scripting: enabled) and (width >= 48rem)",
+      "(prefers-reduced-motion: no-preference)",
+      "(scripting: enabled) and (prefers-reduced-motion: no-preference) and (width >= 48rem)",
+      "(width >= 37.5rem) and ((width < 48rem))",
+      "not all and (width >= 48rem)",
+      "not all and (width >= 37.5rem)",
+      "(hover: none) and (pointer: coarse)",
+      "(max-width: 600px)",
+      "(prefers-reduced-motion)",
+      "(pointer: coarse)",
+      "(width >= 768px)"
+    ],
+    "animations": [
+      {
+        "name": "transition",
+        "property": "opacity",
+        "duration": "0.2s"
+      }
+    ],
+    "forms": [
+      {
+        "action": "/login",
+        "method": "GET",
+        "fields": [
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email",
+            "placeholder": "Email",
+            "required": false
+          }
+        ],
+        "submitLabel": "Continue",
+        "hasValidation": true
+      }
+    ],
+    "interactiveElements": [
+      {
+        "kind": "button",
+        "selector": "button-0",
+        "label": "Continue with Google"
+      },
+      {
+        "kind": "button",
+        "selector": "button-1",
+        "label": "Continue with GitHub"
+      },
+      {
+        "kind": "button",
+        "selector": "button-2",
+        "label": "Continue with Apple"
+      },
+      {
+        "kind": "button",
+        "selector": "button-3",
+        "label": "Continue"
+      }
+    ],
+    "images": [],
+    "stylesheets": [
+      "https://lovable.dev/assets/globals-CNcnNSL_.css",
+      "https://lovable.dev/assets/fonts-DJ9QoKXx.css",
+      "https://lovable.dev/assets/app-shared-DFe-Lbx5.css",
+      "https://lovable.dev/assets/app-boot-LZ075GGe.css",
+      "https://lovable.dev/assets/ui-password-input-q5gntesh.css",
+      "https://lovable.dev/assets/dashboard-shared-XrNNOw-q.css",
+      "https://lovable.dev/assets/dashboard-boot-shared-CCAsT8dg.css",
+      "https://lovable.dev/assets/app-lazy-shared-D16E2njm.css"
+    ],
+    "scripts": [
+      "https://accounts.google.com/gsi/client",
+      "https://lovable.dev/assets/index-PlhFNc4e.js"
+    ],
+    "fonts": [
+      "https://lovable.dev/assets/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "https://lovable.dev/assets/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "https://lovable.dev/assets/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "https://lovable.dev/assets/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "https://lovable.dev/assets/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "https://lovable.dev/assets/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2"
+    ],
+    "videos": [],
+    "backgroundImages": [],
+    "inlineSvgsCount": 8,
+    "layoutMetrics": {
+      "desktop": {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 900,
+        "scrollHeight": 900,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      },
+      "tablet": {
+        "viewport": "tablet",
+        "width": 768,
+        "height": 1024,
+        "scrollHeight": 1024,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      },
+      "mobile": {
+        "viewport": "mobile",
+        "width": 390,
+        "height": 844,
+        "scrollHeight": 844,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      }
+    },
+    "screenshots": {
+      "desktop": "/screenshots/page_0_desktop.png",
+      "tablet": "/screenshots/page_0_tablet.png",
+      "mobile": "/screenshots/page_0_mobile.png"
+    }
+  },
+  {
+    "url": "https://lovable.dev/signup?redirect=%2Fdashboard",
+    "canonicalPath": "/signup?redirect=%2Fdashboard",
+    "depth": 1,
+    "title": "Create account",
+    "status": 200,
+    "statusText": "OK",
+    "latencyMs": 6581,
+    "templateSignature": "script>style>div.isolate>script>script>script>section",
+    "isPagination": false,
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover",
+      "theme-color": "#fcfbf8",
+      "csp-nonce": "taAazwEij7t3PM5EyvrlLg==",
+      "robots": "noindex",
+      "referrer": "no-referrer",
+      "description": "Create account for Lovable"
+    },
+    "domTree": {
+      "tag": "body",
+      "classes": [
+        "flex",
+        "min-h-dvh",
+        "flex-col"
+      ],
+      "childrenCount": 2,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "children": [
+        {
+          "tag": "div",
+          "classes": [
+            "isolate",
+            "flex",
+            "min-h-0",
+            "flex-1",
+            "flex-col"
+          ],
+          "childrenCount": 4,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900
+          },
+          "children": [
+            {
+              "tag": "output",
+              "classes": [
+                "pulse10l6tqk",
+                "pulse1i1rx1s",
+                "pulsejm9jq1",
+                "pulse1717udv",
+                "pulseb3r6kr"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": -1,
+                "y": -1,
+                "width": 1,
+                "height": 1
+              },
+              "children": []
+            },
+            {
+              "tag": "span",
+              "classes": [],
+              "childrenCount": 0,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "fixed",
+                "right-4",
+                "z-50",
+                "flex",
+                "flex-col-reverse"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": 1424,
+                "y": 884,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "contents"
+              ],
+              "childrenCount": 1,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "flex",
+                    "min-h-dvh",
+                    "flex-col"
+                  ],
+                  "childrenCount": 1,
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "grid",
+                        "flex-1",
+                        "lg:grid-cols-2"
+                      ],
+                      "childrenCount": 2,
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 1440,
+                        "height": 900
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "classes": [],
+          "childrenCount": 0,
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1440,
+            "height": 0
+          },
+          "children": []
+        }
+      ]
+    },
+    "headings": [
+      {
+        "level": 1,
+        "text": "Create your account"
+      }
+    ],
+    "navLinks": [],
+    "internalLinks": [
+      "https://lovable.dev/login?redirect=%2Fdashboard",
+      "https://lovable.dev/terms",
+      "https://lovable.dev/privacy",
+      "https://lovable.dev/pricing?feature=BIZ_SSO"
+    ],
+    "paginationLinks": [],
+    "typography": [
+      {
+        "role": "h1",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "480",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Create your account"
+      },
+      {
+        "role": "body",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "(function J(e,t,s,o,l){try{const d=document.documentElement,"
+      },
+      {
+        "role": "button",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "480",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Continue with Google"
+      }
+    ],
+    "colors": [],
+    "gradients": [],
+    "spacings": {
+      "containerMaxWidths": [
+        "350px"
+      ],
+      "sectionPaddings": [],
+      "gaps": [
+        "12px",
+        "32px",
+        "16px",
+        "8px",
+        "6px"
+      ],
+      "borderRadii": [
+        "3.35544e+07px",
+        "12px",
+        "16px"
+      ],
+      "boxShadows": [
+        "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0"
+      ]
+    },
+    "breakpoints": [
+      "(-webkit-device-pixel-ratio >= 2), (resolution >= 2x)",
+      "(forced-colors: active)",
+      "(prefers-reduced-motion: reduce)",
+      "(scripting: enabled) and (width >= 48rem)",
+      "(prefers-reduced-motion: no-preference)",
+      "(scripting: enabled) and (prefers-reduced-motion: no-preference) and (width >= 48rem)",
+      "(width >= 37.5rem) and ((width < 48rem))",
+      "not all and (width >= 48rem)",
+      "not all and (width >= 37.5rem)",
+      "(hover: none) and (pointer: coarse)",
+      "(max-width: 600px)",
+      "(prefers-reduced-motion)",
+      "(pointer: coarse)",
+      "(width >= 768px)",
+      "screen and (-ms-high-contrast:active)",
+      "screen and (preferes-contrast:more)"
+    ],
+    "animations": [
+      {
+        "name": "transition",
+        "property": "opacity",
+        "duration": "0.2s"
+      }
+    ],
+    "forms": [
+      {
+        "action": "/signup",
+        "method": "GET",
+        "fields": [
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email",
+            "placeholder": "Email",
+            "required": false
+          }
+        ],
+        "submitLabel": "Continue",
+        "hasValidation": true
+      }
+    ],
+    "interactiveElements": [
+      {
+        "kind": "button",
+        "selector": "button-0",
+        "label": "Continue with Google"
+      },
+      {
+        "kind": "button",
+        "selector": "button-1",
+        "label": "Continue with GitHub"
+      },
+      {
+        "kind": "button",
+        "selector": "button-2",
+        "label": "Continue with Apple"
+      },
+      {
+        "kind": "button",
+        "selector": "button-3",
+        "label": "Continue"
+      }
+    ],
+    "images": [],
+    "stylesheets": [
+      "https://lovable.dev/assets/globals-CNcnNSL_.css",
+      "https://lovable.dev/assets/fonts-DJ9QoKXx.css",
+      "https://lovable.dev/assets/app-shared-DFe-Lbx5.css",
+      "https://lovable.dev/assets/app-boot-LZ075GGe.css",
+      "https://lovable.dev/assets/ui-password-input-q5gntesh.css",
+      "https://lovable.dev/assets/dashboard-shared-XrNNOw-q.css",
+      "https://lovable.dev/assets/dashboard-boot-shared-CCAsT8dg.css",
+      "https://lovable.dev/assets/app-lazy-shared-D16E2njm.css",
+      "https://accounts.google.com/gsi/style"
+    ],
+    "scripts": [
+      "https://accounts.google.com/gsi/client",
+      "https://lovable.dev/assets/index-PlhFNc4e.js"
+    ],
+    "fonts": [
+      "https://lovable.dev/assets/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "https://lovable.dev/assets/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "https://lovable.dev/assets/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "https://lovable.dev/assets/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "https://lovable.dev/assets/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "https://lovable.dev/assets/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2"
+    ],
+    "videos": [],
+    "backgroundImages": [],
+    "inlineSvgsCount": 8,
+    "layoutMetrics": {
+      "desktop": {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 900,
+        "scrollHeight": 900,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      },
+      "tablet": {
+        "viewport": "tablet",
+        "width": 768,
+        "height": 1024,
+        "scrollHeight": 1024,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      },
+      "mobile": {
+        "viewport": "mobile",
+        "width": 390,
+        "height": 844,
+        "scrollHeight": 844,
+        "horizontalOverflow": false,
+        "headerHeight": 0,
+        "footerHeight": 0,
+        "navLinkCount": 0,
+        "sectionCount": 4,
+        "gridCount": 5,
+        "flexCount": 18
+      }
+    },
+    "screenshots": {
+      "desktop": "/screenshots/page_1_desktop.png",
+      "tablet": "/screenshots/page_1_tablet.png",
+      "mobile": "/screenshots/page_1_mobile.png"
+    }
+  },
+  {
+    "url": "https://lovable.dev/pricing?feature=BIZ_SSO",
+    "canonicalPath": "/pricing?feature=BIZ_SSO",
+    "depth": 1,
+    "title": "Lovable Pricing",
+    "status": 200,
+    "statusText": "OK",
+    "latencyMs": 8232,
+    "templateSignature": "a.rounded-1.5>section.pulse8mw8q1>script>style>div.isolate>script>script>script>div.pointer-events-none>section",
+    "isPagination": false,
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "theme-color": "#fcfbf8",
+      "og:locale:alternate": "ja_JP",
+      "csp-nonce": "7xEwEFNkc/cxkEVYWKhVOw==",
+      "description": "Compare Lovable's transparent pricing plans for individuals and teams. Choose the right option to build apps, internal tools, and prototypes faster.",
+      "robots": "index, follow",
+      "og:title": "Lovable Pricing",
+      "og:description": "Compare Lovable's transparent pricing plans for individuals and teams. Choose the right option to build apps, internal tools, and prototypes faster.",
+      "og:type": "website",
+      "og:site_name": "Lovable",
+      "og:locale": "en_US",
+      "twitter:title": "Lovable Pricing",
+      "twitter:description": "Compare Lovable's transparent pricing plans for individuals and teams. Choose the right option to build apps, internal tools, and prototypes faster.",
+      "twitter:creator": "@Lovable",
+      "og:image": "https://assets.lovable.dev/content/marketing/social/lovable-social-preview-fe2fea6c.jpg",
+      "og:image:type": "image/jpeg",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Lovable",
+      "twitter:card": "summary_large_image",
+      "twitter:image": "https://assets.lovable.dev/content/marketing/social/lovable-social-preview-fe2fea6c.jpg",
+      "twitter:image:alt": "Lovable",
+      "og:video": "https://assets.lovable.dev/content/marketing/social/lovable-social-preview-59c0ca92.mp4",
+      "og:video:secure_url": "https://assets.lovable.dev/content/marketing/social/lovable-social-preview-59c0ca92.mp4",
+      "og:video:type": "video/mp4",
+      "og:video:width": "1200",
+      "og:video:height": "630"
+    },
+    "domTree": {
+      "tag": "body",
+      "classes": [
+        "flex",
+        "min-h-dvh",
+        "flex-col"
+      ],
+      "childrenCount": 5,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 4231
+      },
+      "children": [
+        {
+          "tag": "a",
+          "classes": [
+            "rounded-1.5",
+            "fixed",
+            "top-4",
+            "left-4",
+            "z-[9999]"
+          ],
+          "textPreview": "Skip to main content",
+          "childrenCount": 0,
+          "rect": {
+            "x": 15,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          },
+          "children": []
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "pulse8mw8q1",
+            "pulseulix3a",
+            "pulseeo5q6c",
+            "pulsehdynfh",
+            "pulse1rrd9ay"
+          ],
+          "childrenCount": 2,
+          "rect": {
+            "x": 1136,
+            "y": 641,
+            "width": 288,
+            "height": 243
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "text-sm",
+                "max-md:text-center",
+                "max-md:text-pretty"
+              ],
+              "childrenCount": 1,
+              "rect": {
+                "x": 1160,
+                "y": 665,
+                "width": 240,
+                "height": 63
+              },
+              "children": [
+                {
+                  "tag": "span",
+                  "classes": [],
+                  "childrenCount": 1,
+                  "rect": {
+                    "x": 1160,
+                    "y": 666,
+                    "width": 213,
+                    "height": 60
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "text-sm",
+                        "underline"
+                      ],
+                      "textPreview": "Privacy Policy",
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1270,
+                        "y": 708,
+                        "width": 84,
+                        "height": 18
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "flex",
+                "flex-col",
+                "gap-2.5"
+              ],
+              "childrenCount": 2,
+              "rect": {
+                "x": 1160,
+                "y": 744,
+                "width": 240,
+                "height": 116
+              },
+              "children": [
+                {
+                  "tag": "button",
+                  "classes": [
+                    "pulseatarpr",
+                    "pulseaatb59",
+                    "pulse1de99jn",
+                    "pulse1hl8ikr",
+                    "pulse1uczgqu"
+                  ],
+                  "childrenCount": 7,
+                  "rect": {
+                    "x": 1160,
+                    "y": 744,
+                    "width": 240,
+                    "height": 32
+                  },
+                  "children": [
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "pulsexo8cq6",
+                        "fx-layer",
+                        "fx-layer-fade"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "pulse7yzmhk",
+                        "pulsefenz5p",
+                        "pulse8hw7ji",
+                        "pulse1q2wzqq",
+                        "pulse15v4bud"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "pulsexo8cq6",
+                        "fx-layer",
+                        "fx-layer-fade"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "fx-layer"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "fx-layer"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "pulsexo8cq6",
+                        "fx-layer",
+                        "fx-layer-fade"
+                      ],
+                      "childrenCount": 0,
+                      "rect": {
+                        "x": 1160,
+                        "y": 744,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "pulse3nfvp2",
+                        "pulseh8yej3",
+                        "pulse5yr21d",
+                        "pulse6s0dn4",
+                        "pulsel56j7k"
+                      ],
+                      "childrenCount": 1,
+                      "rect": {
+                        "x": 1170,
+                        "y": 750,
+                        "width": 220,
+                        "height": 20
+                      }
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "flex",
+                    "gap-2.5",
+                    "max-md:flex-row",
+                    "md:flex-col"
+                  ],
+                  "childrenCount": 2,
+                  "rect": {
+                    "x": 1160,
+                    "y": 786,
+                    "width": 240,
+                    "height": 74
+                  },
+                  "children": [
+                    {
+                      "tag": "button",
+                      "classes": [
+                        "pulseatarpr",
+                        "pulseaatb59",
+                        "pulse1de99jn",
+                        "pulse1hl8ikr",
+                        "pulse1uczgqu"
+                      ],
+                      "childrenCount": 2,
+                      "rect": {
+                        "x": 1160,
+                        "y": 786,
+                        "width": 240,
+                        "height": 32
+                      }
+                    },
+                    {
+                      "tag": "button",
+                      "classes": [
+                        "pulseatarpr",
+                        "pulseaatb59",
+                        "pulse1de99jn",
+                        "pulse1hl8ikr",
+                        "pulse1uczgqu"
+                      ],
+                      "childrenCount": 2,
+                      "rect": {
+                        "x": 1160,
+                        "y": 828,
+                        "width": 240,
+                        "height": 32
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "classes": [
+            "isolate",
+            "flex",
+            "min-h-0",
+            "flex-1",
+            "flex-col"
+          ],
+          "childrenCount": 4,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 4231
+          },
+          "children": [
+            {
+              "tag": "output",
+              "classes": [
+                "pulse10l6tqk",
+                "pulse1i1rx1s",
+                "pulsejm9jq1",
+                "pulse1717udv",
+                "pulseb3r6kr"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": -1,
+                "y": -1,
+                "width": 1,
+                "height": 1
+              },
+              "children": []
+            },
+            {
+              "tag": "span",
+              "classes": [],
+              "childrenCount": 0,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "fixed",
+                "right-4",
+                "z-50",
+                "flex",
+                "flex-col-reverse"
+              ],
+              "childrenCount": 0,
+              "rect": {
+                "x": 1424,
+                "y": 884,
+                "width": 0,
+                "height": 0
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "contents"
+              ],
+              "childrenCount": 1,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "marketing-content-theme",
+                    "bg-marketing-background",
+                    "relative",
+                    "min-h-screen",
+                    "w-full"
+                  ],
+                  "childrenCount": 1,
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 4231
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "relative"
+                      ],
+                      "childrenCount": 3,
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 1440,
+                        "height": 4231
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "classes": [
+            "pointer-events-none",
+            "fixed",
+            "inset-x-0",
+            "-top-[7px]",
+            "z-[60]"
+          ],
+          "childrenCount": 0,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "children": []
+        },
+        {
+          "tag": "section",
+          "classes": [],
+          "childrenCount": 0,
+          "rect": {
+            "x": 0,
+            "y": 4231,
+            "width": 1440,
+            "height": 0
+          },
+          "children": []
+        }
+      ]
+    },
+    "headings": [
+      {
+        "level": 1,
+        "text": "Pricing"
+      },
+      {
+        "level": 2,
+        "text": "Plans"
+      },
+      {
+        "level": 3,
+        "text": "Free"
+      },
+      {
+        "level": 3,
+        "text": "Pro"
+      },
+      {
+        "level": 3,
+        "text": "Business"
+      },
+      {
+        "level": 3,
+        "text": "Enterprise"
+      },
+      {
+        "level": 3,
+        "text": "Lovable for students"
+      },
+      {
+        "level": 3,
+        "text": "Lovable for campus"
+      },
+      {
+        "level": 3,
+        "text": "Lovable for kids"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "level": 3,
+        "text": "What is Lovable and how does it work?"
+      },
+      {
+        "level": 3,
+        "text": "What is a credit?"
+      },
+      {
+        "level": 3,
+        "text": "How do I use credits in Lovable?"
+      },
+      {
+        "level": 3,
+        "text": "Do credits expire?"
+      },
+      {
+        "level": 3,
+        "text": "What happens to my credits if my subscription ends?"
+      },
+      {
+        "level": 3,
+        "text": "Are credits refundable?"
+      },
+      {
+        "level": 3,
+        "text": "What is included in free and paid plans?"
+      },
+      {
+        "level": 3,
+        "text": "How do I buy credits for a team, class, or community?"
+      },
+      {
+        "level": 3,
+        "text": "Do you charge per seat or per user?"
+      },
+      {
+        "level": 3,
+        "text": "How much does it cost to run my app on Lovable?"
+      },
+      {
+        "level": 3,
+        "text": "Why is the Business plan more expensive?"
+      },
+      {
+        "level": 3,
+        "text": "Who owns the projects and code?"
+      },
+      {
+        "level": 3,
+        "text": "Do you offer a student discount?"
+      },
+      {
+        "level": 3,
+        "text": "Where can I find out more?"
+      },
+      {
+        "level": 3,
+        "text": "Related articles"
+      },
+      {
+        "level": 2,
+        "text": "Ready to bring your idea to life?"
+      },
+      {
+        "level": 2,
+        "text": "Product"
+      },
+      {
+        "level": 2,
+        "text": "Solutions"
+      },
+      {
+        "level": 2,
+        "text": "Resources"
+      },
+      {
+        "level": 2,
+        "text": "Community"
+      },
+      {
+        "level": 2,
+        "text": "Company"
+      }
+    ],
+    "navLinks": [
+      {
+        "text": "Community",
+        "href": "https://lovable.dev/community",
+        "isExternal": false
+      },
+      {
+        "text": "Enterprise",
+        "href": "https://lovable.dev/enterprise-landing",
+        "isExternal": false
+      },
+      {
+        "text": "Pricing",
+        "href": "https://lovable.dev/pricing",
+        "isExternal": false
+      },
+      {
+        "text": "Security",
+        "href": "https://lovable.dev/security",
+        "isExternal": false
+      },
+      {
+        "text": "Log in",
+        "href": "https://lovable.dev/login?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+        "isExternal": false
+      },
+      {
+        "text": "Get started",
+        "href": "https://lovable.dev/signup?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+        "isExternal": false
+      },
+      {
+        "text": "Pricing",
+        "href": "https://lovable.dev/pricing",
+        "isExternal": false
+      },
+      {
+        "text": "Student discount",
+        "href": "https://lovable.dev/students",
+        "isExternal": false
+      },
+      {
+        "text": "Download apps",
+        "href": "https://lovable.dev/download",
+        "isExternal": false
+      },
+      {
+        "text": "App builder",
+        "href": "https://lovable.dev/build/app-builder",
+        "isExternal": false
+      },
+      {
+        "text": "Website builder",
+        "href": "https://lovable.dev/build/website-builder",
+        "isExternal": false
+      },
+      {
+        "text": "AI-powered apps",
+        "href": "https://lovable.dev/use-cases/ai-apps",
+        "isExternal": false
+      },
+      {
+        "text": "Prototyping",
+        "href": "https://lovable.dev/prototypes",
+        "isExternal": false
+      },
+      {
+        "text": "Internal Tools",
+        "href": "https://lovable.dev/tools",
+        "isExternal": false
+      },
+      {
+        "text": "Connections(opens in new window)",
+        "href": "https://docs.lovable.dev/integrations/introduction",
+        "isExternal": true
+      },
+      {
+        "text": "Changelog(opens in new window)",
+        "href": "https://docs.lovable.dev/changelog",
+        "isExternal": true
+      },
+      {
+        "text": "Status(opens in new window)",
+        "href": "https://status.lovable.dev/",
+        "isExternal": true
+      },
+      {
+        "text": "For work",
+        "href": "https://lovable.dev/for-work",
+        "isExternal": false
+      },
+      {
+        "text": "Small businesses",
+        "href": "https://lovable.dev/small-business",
+        "isExternal": false
+      },
+      {
+        "text": "Founders",
+        "href": "https://lovable.dev/founders",
+        "isExternal": false
+      },
+      {
+        "text": "Product Managers",
+        "href": "https://lovable.dev/product-managers",
+        "isExternal": false
+      },
+      {
+        "text": "Designers",
+        "href": "https://lovable.dev/designers",
+        "isExternal": false
+      },
+      {
+        "text": "Marketers",
+        "href": "https://lovable.dev/marketers",
+        "isExternal": false
+      },
+      {
+        "text": "Sales",
+        "href": "https://lovable.dev/sales",
+        "isExternal": false
+      },
+      {
+        "text": "Ops",
+        "href": "https://lovable.dev/ops",
+        "isExternal": false
+      },
+      {
+        "text": "People",
+        "href": "https://lovable.dev/people",
+        "isExternal": false
+      },
+      {
+        "text": "Learn(opens in new window)",
+        "href": "https://docs.lovable.dev/introduction/welcome",
+        "isExternal": true
+      },
+      {
+        "text": "Templates",
+        "href": "https://lovable.dev/templates",
+        "isExternal": false
+      },
+      {
+        "text": "Guides",
+        "href": "https://lovable.dev/guides",
+        "isExternal": false
+      },
+      {
+        "text": "Connectors",
+        "href": "https://lovable.dev/connect",
+        "isExternal": false
+      }
+    ],
+    "internalLinks": [
+      "https://lovable.dev/privacy",
+      "https://lovable.dev/home",
+      "https://lovable.dev/community",
+      "https://lovable.dev/enterprise-landing",
+      "https://lovable.dev/pricing",
+      "https://lovable.dev/security",
+      "https://lovable.dev/login?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+      "https://lovable.dev/signup?redirect=%2Fpricing%3Ffeature%3DBIZ_SSO",
+      "https://lovable.dev/signup",
+      "https://lovable.dev/enterprise-form",
+      "https://lovable.dev/students",
+      "https://lovable.dev/classroom",
+      "https://lovable.dev/download",
+      "https://lovable.dev/build/app-builder",
+      "https://lovable.dev/build/website-builder",
+      "https://lovable.dev/use-cases/ai-apps",
+      "https://lovable.dev/prototypes",
+      "https://lovable.dev/tools",
+      "https://lovable.dev/for-work",
+      "https://lovable.dev/small-business",
+      "https://lovable.dev/founders",
+      "https://lovable.dev/product-managers",
+      "https://lovable.dev/designers",
+      "https://lovable.dev/marketers",
+      "https://lovable.dev/sales",
+      "https://lovable.dev/ops",
+      "https://lovable.dev/people",
+      "https://lovable.dev/templates",
+      "https://lovable.dev/guides",
+      "https://lovable.dev/connect",
+      "https://lovable.dev/mcp",
+      "https://lovable.dev/videos",
+      "https://lovable.dev/blog",
+      "https://lovable.dev/support",
+      "https://lovable.dev/reviews",
+      "https://lovable.dev/sitemap",
+      "https://lovable.dev/partners",
+      "https://lovable.dev/partners/affiliates",
+      "https://lovable.dev/community-code-of-conduct",
+      "https://lovable.dev/vision",
+      "https://lovable.dev/careers",
+      "https://lovable.dev/brand",
+      "https://lovable.dev/terms",
+      "https://lovable.dev/cookie-policy",
+      "https://lovable.dev/do-not-sell-or-share-my-personal-information"
+    ],
+    "paginationLinks": [],
+    "typography": [
+      {
+        "role": "h1",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "52px",
+        "fontWeight": "600",
+        "lineHeight": "52px",
+        "letterSpacing": "-2.08px",
+        "color": "oklch(0.2221 0 0)",
+        "sampleText": "Pricing"
+      },
+      {
+        "role": "h2",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "480",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.2221 0 0)",
+        "sampleText": "Plans"
+      },
+      {
+        "role": "h3",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "lineHeight": "26.4px",
+        "letterSpacing": "-0.72px",
+        "color": "oklch(0.2221 0 0)",
+        "sampleText": "Free"
+      },
+      {
+        "role": "body",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Skip to main contentWe use cookies to enhance your developme"
+      },
+      {
+        "role": "nav",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "nav"
+      },
+      {
+        "role": "button",
+        "fontFamily": "\"Camera Plain Variable\", ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "color": "oklch(0.1 0 0)",
+        "sampleText": "Accept all"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#FCFBF8",
+        "rgb": "rgb(252, 251, 248)",
+        "usage": "background",
+        "count": 1
+      }
+    ],
+    "gradients": [
+      "linear-gradient(in srgb, rgba(0, 0, 0, 0), oklch(0 0 0 / 0.04)), linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0))"
+    ],
+    "spacings": {
+      "containerMaxWidths": [
+        "1174px"
+      ],
+      "sectionPaddings": [
+        "24px 24px",
+        "56px 0px",
+        "80px 0px"
+      ],
+      "gaps": [
+        "16px",
+        "10px",
+        "12px",
+        "2px normal",
+        "normal 24px",
+        "normal 2px",
+        "4px",
+        "32px",
+        "8px",
+        "24px"
+      ],
+      "borderRadii": [
+        "6px",
+        "32px",
+        "3.35544e+07px",
+        "4px",
+        "26px"
+      ],
+      "boxShadows": [
+        "rgba(0, 0, 0, 0) 0px 0px 0px 1px, oklch(0.9999 0 107) 0px 0px 0px 1px, rgba(119, 119, 113, 0.16) 0px 0px 0px 2px, rgba(0",
+        "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+        "rgba(0, 0, 0, 0.08) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.16) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0.16) 0px 0px 0px 1"
+      ]
+    },
+    "breakpoints": [
+      "(-webkit-device-pixel-ratio >= 2), (resolution >= 2x)",
+      "(forced-colors: active)",
+      "(prefers-reduced-motion: reduce)",
+      "(scripting: enabled) and (width >= 48rem)",
+      "(prefers-reduced-motion: no-preference)",
+      "(scripting: enabled) and (prefers-reduced-motion: no-preference) and (width >= 48rem)",
+      "(width >= 37.5rem) and ((width < 48rem))",
+      "not all and (width >= 48rem)",
+      "not all and (width >= 37.5rem)",
+      "(pointer: coarse)",
+      "(width >= 768px)",
+      "(hover: none) and (pointer: coarse)",
+      "(max-width: 600px)",
+      "(prefers-reduced-motion)",
+      "(display-mode: browser)"
+    ],
+    "animations": [
+      {
+        "name": "transition",
+        "property": "opacity",
+        "duration": "0.2s"
+      },
+      {
+        "name": "transition",
+        "property": "opacity, background-color",
+        "duration": "0.3s"
+      },
+      {
+        "name": "transition",
+        "property": "opacity, background-color",
+        "duration": "0.35s"
+      },
+      {
+        "name": "transition",
+        "property": "opacity",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--nav-item-hover-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "background-color, box-shadow, color",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "background-color, box-shadow, color",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      },
+      {
+        "name": "transition",
+        "property": "--button-overlay-lmk",
+        "duration": "0.15s"
+      }
+    ],
+    "forms": [
+      {
+        "id": "footer-chat-input",
+        "action": "/pricing",
+        "method": "GET",
+        "fields": [],
+        "submitLabel": "Submit",
+        "hasValidation": false
+      }
+    ],
+    "interactiveElements": [
+      {
+        "kind": "menu",
+        "selector": "nav:nth-of-type(1)",
+        "label": "SolutionsResourcesCommunityEnterprisePricingSecurity"
+      },
+      {
+        "kind": "menu",
+        "selector": "nav:nth-of-type(2)",
+        "label": "ProductPricingStudent discountDownload appsApp builderWebsit"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-0",
+        "label": "Navigation menu",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-1",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-2",
+        "label": "Invite-only publishing info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-3",
+        "label": "100 monthly credits",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-4",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-5",
+        "label": "Credit rollovers info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-6",
+        "label": "100 monthly credits",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-7",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-8",
+        "label": "Workspace publishing info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-9",
+        "label": "Build",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-10",
+        "label": "EN",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "dropdown",
+        "selector": ".dropdown-11",
+        "label": "Legal",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-0",
+        "label": "Accept all"
+      },
+      {
+        "kind": "button",
+        "selector": "button-1",
+        "label": "Manage preferences"
+      },
+      {
+        "kind": "button",
+        "selector": "button-2",
+        "label": "Reject all"
+      },
+      {
+        "kind": "button",
+        "selector": "button-3",
+        "label": "Solutions",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-4",
+        "label": "Resources",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-5",
+        "label": "Navigation menu",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-6",
+        "label": "Monthly"
+      },
+      {
+        "kind": "button",
+        "selector": "button-7",
+        "label": "Yearly2 months free"
+      },
+      {
+        "kind": "button",
+        "selector": "button-8",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-9",
+        "label": "Invite-only publishing info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-10",
+        "label": "100 monthly credits",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-11",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-12",
+        "label": "Credit rollovers info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-13",
+        "label": "100 monthly credits",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-14",
+        "label": "Free grants",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-15",
+        "label": "Workspace publishing info",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-16",
+        "label": "What is Lovable and how does it work?",
+        "ariaExpanded": "true",
+        "ariaControls": "base-ui-_R_1d9b9c6clij5ikmpdbla56H1_"
+      },
+      {
+        "kind": "button",
+        "selector": "button-17",
+        "label": "What is a credit?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-18",
+        "label": "How do I use credits in Lovable?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-19",
+        "label": "Do credits expire?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-20",
+        "label": "What happens to my credits if my subscription ends?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-21",
+        "label": "Are credits refundable?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-22",
+        "label": "What is included in free and paid plans?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-23",
+        "label": "How do I buy credits for a team, class, or community?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-24",
+        "label": "Do you charge per seat or per user?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-25",
+        "label": "How much does it cost to run my app on Lovable?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-26",
+        "label": "Why is the Business plan more expensive?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-27",
+        "label": "Who owns the projects and code?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-28",
+        "label": "Do you offer a student discount?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-29",
+        "label": "Where can I find out more?",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-30",
+        "label": "Additional actions"
+      },
+      {
+        "kind": "button",
+        "selector": "button-31",
+        "label": "Build",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-32",
+        "label": "Transcribe"
+      },
+      {
+        "kind": "button",
+        "selector": "button-33",
+        "label": "EN",
+        "ariaExpanded": "false"
+      },
+      {
+        "kind": "button",
+        "selector": "button-34",
+        "label": "Legal",
+        "ariaExpanded": "false"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://lovable.dev/cdn-cgi/image/width=1000,f=auto,fit=scale-down/https://assets.lovable.dev/img/marketing-content/_shared/faq/view-credits-on-message.png",
+        "alt": "View credits cost on each message",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "renderedWidth": 0,
+        "renderedHeight": 0,
+        "isLazy": true,
+        "isLogo": false,
+        "isBackground": false
+      }
+    ],
+    "stylesheets": [
+      "https://lovable.dev/assets/globals-CNcnNSL_.css",
+      "https://lovable.dev/assets/fonts-DJ9QoKXx.css",
+      "https://lovable.dev/assets/app-shared-DFe-Lbx5.css",
+      "https://lovable.dev/assets/app-boot-LZ075GGe.css",
+      "https://lovable.dev/assets/ui-password-input-q5gntesh.css",
+      "https://lovable.dev/assets/dashboard-shared-XrNNOw-q.css",
+      "https://lovable.dev/assets/dashboard-boot-shared-CCAsT8dg.css",
+      "https://lovable.dev/assets/app-lazy-shared-D16E2njm.css",
+      "https://lovable.dev/assets/external-project-import-Ca3lp5rl.css"
+    ],
+    "scripts": [
+      "https://lovable.dev/assets/index-PlhFNc4e.js"
+    ],
+    "fonts": [
+      "https://lovable.dev/assets/roboto-mono-cyrillic-ext-wght-normal-BUDPrIko.woff2",
+      "https://lovable.dev/assets/roboto-mono-cyrillic-wght-normal-HUlVHixE.woff2",
+      "https://lovable.dev/assets/roboto-mono-greek-wght-normal-BJJTbwTT.woff2",
+      "https://lovable.dev/assets/roboto-mono-vietnamese-wght-normal-DlC-zuDL.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-ext-wght-normal-QAYlOegK.woff2",
+      "https://lovable.dev/assets/roboto-mono-latin-wght-normal-CZtBPCCa.woff2",
+      "https://lovable.dev/assets/CameraPlainVariable-c48bd243-BhPypTEq.woff2",
+      "https://lovable.dev/assets/CameraPlainVariableRegularItalic-8524cd9a-BrZviWSE.woff2"
+    ],
+    "videos": [],
+    "backgroundImages": [],
+    "inlineSvgsCount": 30,
+    "layoutMetrics": {
+      "desktop": {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 900,
+        "scrollHeight": 4231,
+        "horizontalOverflow": false,
+        "headerHeight": 56,
+        "footerHeight": 1179,
+        "navLinkCount": 48,
+        "sectionCount": 6,
+        "gridCount": 14,
+        "flexCount": 76
+      },
+      "tablet": {
+        "viewport": "tablet",
+        "width": 768,
+        "height": 1024,
+        "scrollHeight": 5638,
+        "horizontalOverflow": false,
+        "headerHeight": 56,
+        "footerHeight": 1630,
+        "navLinkCount": 48,
+        "sectionCount": 6,
+        "gridCount": 12,
+        "flexCount": 78
+      },
+      "mobile": {
+        "viewport": "mobile",
+        "width": 390,
+        "height": 844,
+        "scrollHeight": 7570,
+        "horizontalOverflow": false,
+        "headerHeight": 56,
+        "footerHeight": 1954,
+        "navLinkCount": 48,
+        "sectionCount": 6,
+        "gridCount": 13,
+        "flexCount": 77
+      }
+    },
+    "screenshots": {
+      "desktop": "/screenshots/page_2_desktop.png",
+      "tablet": "/screenshots/page_2_tablet.png",
+      "mobile": "/screenshots/page_2_mobile.png"
+    }
+  }
+]

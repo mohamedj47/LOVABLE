@@ -1,0 +1,129 @@
+[
+  {
+    "id": "feat_56f8b4",
+    "name": "Responsive Header Navigation and Dropdowns",
+    "pagePaths": [
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_c07f75",
+    "name": "Billing Cycle Toggle and Plan Feature Popovers",
+    "pagePaths": [
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_47825a",
+    "name": "FAQ Accordion and Cookie Consent Banner UI",
+    "pagePaths": [
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_cf72b5",
+    "name": "Client-Side Email Validation and Typewriter Auth Shell",
+    "pagePaths": [
+      "/dashboard",
+      "/signup?redirect=%2Fdashboard"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_786b4f",
+    "name": "Server Function RPC Hydration",
+    "pagePaths": [
+      "/dashboard",
+      "/signup?redirect=%2Fdashboard",
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_50f65c",
+    "name": "Email Authentication and Account Registration",
+    "pagePaths": [
+      "/dashboard",
+      "/signup?redirect=%2Fdashboard"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_dafada",
+    "name": "Footer Chat Prompt Submission",
+    "pagePaths": [
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_806265",
+    "name": "OAuth Social Sign-In and Google Identity Services",
+    "pagePaths": [
+      "/dashboard",
+      "/signup?redirect=%2Fdashboard"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_b5f5d7",
+    "name": "Client Telemetry and Error Envelope Reporting",
+    "pagePaths": [
+      "/dashboard",
+      "/signup?redirect=%2Fdashboard",
+      "/pricing?feature=BIZ_SSO"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  },
+  {
+    "id": "feat_25c887",
+    "name": "Authenticated User Dashboard and BIZ_SSO Workspace",
+    "pagePaths": [
+      "/dashboard"
+    ],
+    "selectors": [],
+    "implementationStatus": "documented_only",
+    "requirements": [],
+    "envVarsRequired": [],
+    "endpointPattern": ""
+  }
+]
